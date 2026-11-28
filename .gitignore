@@ -1,0 +1,5 @@
+# generated charts
+cupAndHandle/charts/*.png
+# third-party literature (saved web pages, PDFs) — kept local only
+cupAndHandle/lit/
+__pycache__/
