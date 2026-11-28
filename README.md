@@ -8,4 +8,4 @@ pictures always match the screener.
 - `cupAndHandle/draw_glb.py` — Green Line Breakout (`--scenario`, `--as-of`, `--follow`, `--history`)
 
 PNGs are written to `cupAndHandle/charts/` (not tracked).
-Requires a local checkout of dashboard-screener at the path set in `DASH`.
+Expects dashboard-screener as a sibling of `sandBox/` (`_invest2024/python/dashboard-screener`); `DASH` is resolved relative to the script.
