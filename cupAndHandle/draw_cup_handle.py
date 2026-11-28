@@ -19,7 +19,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-DASH = Path('/home/imagda/_invest2024/python/dashboard-screener')
+DASH = Path(__file__).resolve().parents[3] / 'dashboard-screener'   # sandBox/../dashboard-screener
 sys.path.insert(0, str(DASH))
 import config                                             # noqa: E402
 from src import data_loader                               # noqa: E402
